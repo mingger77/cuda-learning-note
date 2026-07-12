@@ -1,5 +1,5 @@
 build/
-doc/
+docs/
 
 # VS 生成的文件
 *.sln
